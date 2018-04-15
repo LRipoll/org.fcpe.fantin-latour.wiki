@@ -8,4 +8,4 @@ Les principales fonctionnalités offertes par ce projet seront :
 * Aide au recensement des candidats au niveau des différentes instances d'un conseil local (membres du bureau, élus au conseil d'administration/d'école, parents délégués pour le secondaire)
 * Envoi de courriers électroniques personnalisés à destination d'un groupe de personnes (parents délégués d'une classe).
 # Choix techniques
-Java, JavaFX
+Java, JavaFX, Spring, Maven
